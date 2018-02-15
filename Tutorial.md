@@ -42,3 +42,9 @@ $ cd <test-directory>
 $ perctest
 ```
 and it will say if the tests passed or not, how many test cases and tests did run and if there was an error, it will tell you where it happenned.  
+If everything is correct this will appear:  
+![OK image](https://github.com/ThePerkinrex/Perctest/blob/master/docs/OK.png?raw=true)  
+If there is one failed test:  
+![1Fail image](https://github.com/ThePerkinrex/Perctest/blob/master/docs/1fail.png?raw=true)   
+It can handle and show various fails:
+![2Fail image](https://github.com/ThePerkinrex/Perctest/blob/master/docs/2fails.png?raw=true)   
