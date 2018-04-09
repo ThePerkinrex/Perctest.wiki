@@ -13,7 +13,7 @@ class exampleTest(TestCase):
        def test_1(self):
 ```
 For each test you can add assertions, wich are inherited from the class `TestCase`. These are: 
-* `assertEqual(a,b)`: This will check for `a == b`
+* `assertEquals(a,b)`: This will check for `a == b`
 * `assertSame(a,b)`: This will check for `a is b`
 * `assertMore(a,b)`: This will check for `a > b`
 * `assertLess(a,b)`: This will check for `a < b`
@@ -25,14 +25,14 @@ from perctest.__main__ import TestCase
 
 class ExampleTests(TestCase):
        def test_add(self):
-              self.assertEqual(1+2, 3)
-              self.assertEqual(-1+2, 1)
-              self.assertEqual(-1+(-2), 1)
+              self.assertEquals(1+2, 3)
+              self.assertEquals(-1+2, 1)
+              self.assertEquals(-1+(-2), 1)
 
        def test_sub(self):
-              self.assertEqual(3-1, 2)
-              self.assertEqual(-1-2, -3)
-              self.assertEqual(-2-(-1), -1)
+              self.assertEquals(3-1, 2)
+              self.assertEquals(-1-2, -3)
+              self.assertEquals(-2-(-1), -1)
 ```
 
 # How do run tests
